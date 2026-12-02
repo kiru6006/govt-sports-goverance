@@ -173,7 +173,7 @@ Open `http://localhost:5173` in your browser.
 
 ## 🌐 Public Live Demo & Deployment
 
-- **GitHub Pages**: [https://kiru6006.github.io/sports-goverance-agent/](https://kiru6006.github.io/sports-goverance-agent/)
+- **GitHub Pages**: [https://kiru6006.github.io/govt-sports-goverance/](https://kiru6006.github.io/govt-sports-goverance/)
 - **Automated CI/CD**: Automatic GitHub Actions build & deployment to `gh-pages` branch on every push to `main` ([.github/workflows/deploy.yml](.github/workflows/deploy.yml)).
 
 ---
